@@ -79,7 +79,6 @@ organizados para isso.
 - [x] **Fonte oficial preservada** em cada registro, com texto literal e datas em ISO 8601
 - [x] **Atualização diária**, com novas partições publicadas sem reenviar o acervo inteiro
 - [x] **Licença** CC BY-NC 4.0 ([LICENSE](LICENSE))
-- [ ] Decisões de 1º grau (varas, comarcas e juizados): ainda não publicadas
 
 <!-- acervo:fim -->
 
