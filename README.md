@@ -57,23 +57,23 @@ organizados para isso.
 
 | Conteúdo | Registros |
 |---|---:|
-| Decisões judiciais (Releases) | 43.763.957 |
-| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.201.538 |
+| Decisões judiciais (Releases) | 44.527.731 |
+| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.201.544 |
 | Enunciados | 29.928 |
-| Precedentes qualificados | 16.768 |
+| Precedentes qualificados | 16.773 |
 | Decisões administrativas | 595 |
 
 ### O que tem aqui
 
-- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 63 tribunais (16.768)
+- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 63 tribunais (16.773)
 - [x] **Enunciados**: CJF, ENFAM, TCU (29.928)
 - [x] **Decisões administrativas**: CVM (595)
-- [x] **Legislação federal** (191.693 normas)
+- [x] **Legislação federal** (191.699 normas)
 - [x] **Legislação estadual**: 27 unidades da federação (698.420)
 - [x] **Legislação municipal**: 911 municípios em 26 estados (38.601)
 - [x] **Atos de órgãos federais**: 90 órgãos e agências (272.663)
 - [x] **Tratados internacionais** (161)
-- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 43.763.957 decisões de 76 tribunais e órgãos, em 1.493 arquivos (27,7 GiB)
+- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 44.527.731 decisões de 79 tribunais e órgãos, em 1.599 arquivos (27,9 GiB)
 - [x] **Turmas recursais** dos juizados, incluídas nas decisões
 - [x] **ID próprio e estável** em cada registro (prefixos `jfp-`, `jfe-`, `jfa-`, `jfn-`, `jfd-`)
 - [x] **Fonte oficial preservada** em cada registro, com texto literal e datas em ISO 8601
