@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Acervo Jurídico Brasileiro"
+message: "Se você utilizar este acervo em pesquisas, artigos ou ferramentas, cite conforme abaixo."
+type: dataset
+authors:
+  - name: "JurisForce"
+    website: "https://jurisforce.com.br"
+repository-code: "https://github.com/JurisForce/acervo-juridico-brasileiro"
+url: "https://jurisforce.com.br"
+license: CC-BY-NC-4.0
+date-released: "2026-12-11"
+keywords:
+  - direito brasileiro
+  - jurisprudencia
+  - legislacao
+  - precedentes
+  - jurimetria
+  - legal nlp
+  - brasil

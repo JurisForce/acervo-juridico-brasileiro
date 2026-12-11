@@ -59,14 +59,14 @@ organizados para isso.
 |---|---:|
 | Decisões judiciais (Releases) | 44.527.731 |
 | Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.201.544 |
-| Enunciados | 29.928 |
+| Enunciados | 29.129 |
 | Precedentes qualificados | 16.773 |
 | Decisões administrativas | 595 |
 
 ### O que tem aqui
 
 - [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 63 tribunais (16.773)
-- [x] **Enunciados**: CJF, ENFAM, TCU (29.928)
+- [x] **Enunciados**: CJF, ENFAM, TCU (29.129)
 - [x] **Decisões administrativas**: CVM (595)
 - [x] **Legislação federal** (191.699 normas)
 - [x] **Legislação estadual**: 27 unidades da federação (698.420)
@@ -109,6 +109,23 @@ gh release download <tag> -R JurisForce/acervo-juridico-brasileiro -p 'justica-f
 
 Processos em segredo de justiça não entram no acervo.
 
+## Documentação, Schemas e Cobertura
+
+- **[Dicionário de Dados (`DATA_DICTIONARY.md`)](DATA_DICTIONARY.md)** — especificação de campos, datas ISO 8601, prefixos de IDs e `conteudo_status`.
+- **[JSON Schemas 2020-12 (`schemas/`)](schemas/)** — validação formal para precedentes, enunciados, decisões administrativas, normas e decisões judiciais.
+- **[Cobertura Real e Limitações (`COVERAGE.md`)](COVERAGE.md)** e **[`coverage_matrix.csv`](coverage_matrix.csv)** — retrato transparente por tribunal, UF e pilar (o que existe, o que está completo e o que está em expansão).
+- **[`catalog.json`](catalog.json)** e **[`releases-index.json`](releases-index.json)** — índices legíveis por máquina com SHA-256, contagens e URLs diretas dos assets nos Releases.
+- **[`CITATION.cff`](CITATION.cff)** e **[`NOTICE`](NOTICE)** — citação acadêmica e créditos completos das fontes oficiais.
+
+## Ecossistema Aberto da JurisForce (Repositórios Curados)
+
+Se você quer começar rápido sem baixar o acervo inteiro:
+
+- **[`JurisForce/jurisforce-vade-mecum`](https://github.com/JurisForce/jurisforce-vade-mecum)** — CF/88 + 44 códigos e leis federais vigentes estruturados **artigo por artigo (`dispositivos[]`)**, prontos para pesquisa e RAG.
+- **[`JurisForce/jurisforce-precedentes-vinculantes`](https://github.com/JurisForce/jurisforce-precedentes-vinculantes)** — súmulas, súmulas vinculantes, repercussão geral, repetitivos, IRDR, IAC e OJs (100% com tese ou questão jurídica, zero cascas vazias).
+- **[`JurisForce/jurisforce-enunciados-juridicos`](https://github.com/JurisForce/jurisforce-enunciados-juridicos)** — enunciados CJF, ENFAM e TCU saneados, sem duplicatas e com URL oficial.
+- **[`JurisForce/jurisforce-acervo-starter`](https://github.com/JurisForce/jurisforce-acervo-starter)** — kit de início rápido com amostra leve, scripts DuckDB/Python/RAG, schemas e especificação do benchmark jurídico brasileiro.
+
 ## Conheça a JurisForce
 
 Este acervo é uma das bases da JurisForce, o sistema operacional do caso jurídico: casos, estratégia, prazos, equipe,
@@ -133,10 +150,10 @@ A tecnologia assiste; o advogado decide.
 
 ---
 
-## Licença
+## Licença e LGPD
 
-Conteúdo organizado pela JurisForce e licenciado sob
-**[Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](LICENSE)**. Ao reutilizar, cite
-"Acervo Jurídico Brasileiro, JurisForce" e mantenha a fonte original de cada registro.
+Conteúdo organizado pela JurisForce em regime de **acesso aberto não comercial**, licenciado sob
+**[Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](LICENSE)** (não se trata de licença open-source OSI irrestrita para exploração comercial). Ao reutilizar, cite *"Acervo Jurídico Brasileiro, JurisForce"* e mantenha a fonte original de cada registro (ver [`NOTICE`](NOTICE)).
 
-**Uso comercial:** licença separada, sob consulta à JurisForce pelo [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
+- **Uso comercial (escritórios em escala comercial, SaaS, APIs pagas, treinamento de modelos comerciais):** licença separada sob consulta em [jurisforce.com.br/contato](https://jurisforce.com.br/contato).
+- **Pedidos de remoção ou correção (LGPD — Arts. 18 e 41):** envie a solicitação identificando o ID JurisForce (`jfd-...` / `jfp-...`) ou número do processo pelo canal [jurisforce.com.br/contato](https://jurisforce.com.br/contato). Registros excluídos são removidos do repositório e dos Releases nas atualizações subsequentes.
