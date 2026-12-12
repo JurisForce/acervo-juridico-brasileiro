@@ -53,29 +53,29 @@ organizados para isso.
 
 <!-- acervo:inicio -->
 
-**Retrato do acervo em 11/12/2026** (gerado automaticamente a cada atualização)
+**Retrato do acervo em 12/12/2026** (gerado automaticamente a cada atualização)
 
 | Conteúdo | Registros |
 |---|---:|
-| Decisões judiciais (Releases) | 44.527.731 |
-| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.203.131 |
+| Decisões judiciais (Releases) | 47.004.991 |
+| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.203.133 |
 | Enunciados | 29.475 |
-| Precedentes qualificados | 17.325 |
+| Precedentes qualificados | 17.330 |
 | Decisões administrativas | 595 |
 | Taxonomias oficiais (TPU CNJ) | 8.844 |
 
 ### O que tem aqui
 
-- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 68 tribunais (17.325)
+- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 68 tribunais (17.330)
 - [x] **Enunciados**: CJF, ENFAM, FONAJE, PGFN, TCU (29.475)
 - [x] **Decisões administrativas**: CVM (595)
-- [x] **Legislação federal** (191.699 normas)
+- [x] **Legislação federal** (191.701 normas)
 - [x] **Legislação estadual**: 27 unidades da federação (698.420)
 - [x] **Legislação municipal**: 911 municípios em 26 estados (38.623)
 - [x] **Atos de órgãos federais**: 91 órgãos e agências (272.669)
 - [x] **Tratados internacionais** (1.720)
 - [x] **Taxonomias oficiais (TPU CNJ)**: Classes, Assuntos, Movimentos e Documentos (8.844 itens)
-- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 44.527.731 decisões de 79 tribunais e órgãos, em 1.599 arquivos (27,9 GiB)
+- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 47.004.991 decisões de 79 tribunais e órgãos, em 1.667 arquivos (28,8 GiB)
 - [x] **Turmas recursais** dos juizados, incluídas nas decisões
 - [x] **ID próprio e estável** em cada registro (prefixos `jfp-`, `jfe-`, `jfa-`, `jfn-`, `jfd-`, `jft-`)
 - [x] **Fonte oficial preservada** em cada registro, com texto literal e datas em ISO 8601
