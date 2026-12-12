@@ -58,24 +58,26 @@ organizados para isso.
 | Conteúdo | Registros |
 |---|---:|
 | Decisões judiciais (Releases) | 44.527.731 |
-| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.201.544 |
-| Enunciados | 29.129 |
-| Precedentes qualificados | 16.773 |
+| Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.203.131 |
+| Enunciados | 29.475 |
+| Precedentes qualificados | 17.325 |
 | Decisões administrativas | 595 |
+| Taxonomias oficiais (TPU CNJ) | 8.844 |
 
 ### O que tem aqui
 
-- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 63 tribunais (16.773)
-- [x] **Enunciados**: CJF, ENFAM, TCU (29.129)
+- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 68 tribunais (17.325)
+- [x] **Enunciados**: CJF, ENFAM, FONAJE, PGFN, TCU (29.475)
 - [x] **Decisões administrativas**: CVM (595)
 - [x] **Legislação federal** (191.699 normas)
 - [x] **Legislação estadual**: 27 unidades da federação (698.420)
-- [x] **Legislação municipal**: 911 municípios em 26 estados (38.601)
-- [x] **Atos de órgãos federais**: 90 órgãos e agências (272.663)
-- [x] **Tratados internacionais** (161)
+- [x] **Legislação municipal**: 911 municípios em 26 estados (38.623)
+- [x] **Atos de órgãos federais**: 91 órgãos e agências (272.669)
+- [x] **Tratados internacionais** (1.720)
+- [x] **Taxonomias oficiais (TPU CNJ)**: Classes, Assuntos, Movimentos e Documentos (8.844 itens)
 - [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 44.527.731 decisões de 79 tribunais e órgãos, em 1.599 arquivos (27,9 GiB)
 - [x] **Turmas recursais** dos juizados, incluídas nas decisões
-- [x] **ID próprio e estável** em cada registro (prefixos `jfp-`, `jfe-`, `jfa-`, `jfn-`, `jfd-`)
+- [x] **ID próprio e estável** em cada registro (prefixos `jfp-`, `jfe-`, `jfa-`, `jfn-`, `jfd-`, `jft-`)
 - [x] **Fonte oficial preservada** em cada registro, com texto literal e datas em ISO 8601
 - [x] **Atualização diária**, com novas partições publicadas sem reenviar o acervo inteiro
 - [x] **Licença** CC BY-NC 4.0 ([LICENSE](LICENSE))
@@ -96,6 +98,7 @@ legislacao/estadual/<UF>/<tipo>/<década>.jsonl.gz
 legislacao/municipal/<UF>/<município>/<tipo>.jsonl.gz
 legislacao/atos-de-orgaos-federais/<órgão>/<tipo>/<década>.jsonl.gz
 legislacao/tratados/<pasta>.jsonl.gz
+taxonomias/CNJ/<tabela>.jsonl.gz
 ```
 
 As **decisões judiciais** ficam nos [Releases](../../releases), em arquivos
@@ -121,10 +124,11 @@ Processos em segredo de justiça não entram no acervo.
 
 Se você quer começar rápido sem baixar o acervo inteiro:
 
-- **[`JurisForce/jurisforce-vade-mecum`](https://github.com/JurisForce/jurisforce-vade-mecum)** — CF/88 + 44 códigos e leis federais vigentes estruturados **artigo por artigo (`dispositivos[]`)**, prontos para pesquisa e RAG.
-- **[`JurisForce/jurisforce-precedentes-vinculantes`](https://github.com/JurisForce/jurisforce-precedentes-vinculantes)** — súmulas, súmulas vinculantes, repercussão geral, repetitivos, IRDR, IAC e OJs (100% com tese ou questão jurídica, zero cascas vazias).
-- **[`JurisForce/jurisforce-enunciados-juridicos`](https://github.com/JurisForce/jurisforce-enunciados-juridicos)** — enunciados CJF, ENFAM e TCU saneados, sem duplicatas e com URL oficial.
-- **[`JurisForce/jurisforce-acervo-starter`](https://github.com/JurisForce/jurisforce-acervo-starter)** — kit de início rápido com amostra leve, scripts DuckDB/Python/RAG, schemas e especificação do benchmark jurídico brasileiro.
+- **[`JurisForce/jurisforce-vade-mecum`](https://github.com/JurisForce/jurisforce-vade-mecum)** — CF/88 + 44 códigos e leis federais vigentes estruturados **artigo por artigo (`dispositivos[]`)**, com **histórico de alterações legislativas ("Antes e Depois")**, explicação prática e monitor diário do Planalto.
+- **[`JurisForce/jurisforce-precedentes-vinculantes`](https://github.com/JurisForce/jurisforce-precedentes-vinculantes)** — súmulas, súmulas vinculantes, controle concentrado do STF enriquecido, repercussão geral, repetitivos, IRDR, IAC, OJs e súmulas administrativas/contas (CARF, AGU, TCDF, PGDF, CFOAB) — 100% com tese ou questão jurídica, zero cascas vazias.
+- **[`JurisForce/jurisforce-enunciados-juridicos`](https://github.com/JurisForce/jurisforce-enunciados-juridicos)** — enunciados CJF, ENFAM, FONAJE (Cíveis, Criminais e Fazenda Pública), PGFN e TCU saneados, sem duplicatas e com URL oficial.
+- **[`JurisForce/jurisforce-tpu-cnj`](https://github.com/JurisForce/jurisforce-tpu-cnj)** — as 4 Tabelas Processuais Unificadas oficiais do CNJ (Classes, Assuntos, Movimentos e Documentos — 8.844 itens) com hierarquia reconstruída em JSONL.gz e CSV.
+- **[`JurisForce/jurisforce-acervo-starter`](https://github.com/JurisForce/jurisforce-acervo-starter)** — kit de início rápido com amostra leve, scripts DuckDB/Python/RAG, JSON Schemas 2020-12 e especificação do benchmark jurídico brasileiro.
 
 ## Conheça a JurisForce
 
