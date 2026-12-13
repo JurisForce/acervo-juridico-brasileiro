@@ -53,11 +53,11 @@ organizados para isso.
 
 <!-- acervo:inicio -->
 
-**Retrato do acervo em 12/12/2026** (gerado automaticamente a cada atualização)
+**Retrato do acervo em 13/12/2026** (gerado automaticamente a cada atualização)
 
 | Conteúdo | Registros |
 |---|---:|
-| Decisões judiciais (Releases) | 47.004.991 |
+| Decisões judiciais (Releases) | 47.081.287 |
 | Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.203.133 |
 | Enunciados | 29.475 |
 | Precedentes qualificados | 17.330 |
@@ -75,7 +75,7 @@ organizados para isso.
 - [x] **Atos de órgãos federais**: 91 órgãos e agências (272.669)
 - [x] **Tratados internacionais** (1.720)
 - [x] **Taxonomias oficiais (TPU CNJ)**: Classes, Assuntos, Movimentos e Documentos (8.844 itens)
-- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 47.004.991 decisões de 79 tribunais e órgãos, em 1.667 arquivos (28,8 GiB)
+- [x] **Decisões judiciais de 2º grau e tribunais superiores** nos [Releases](../../releases): 47.081.287 decisões de 79 tribunais e órgãos, em 1.668 arquivos (28,8 GiB)
 - [x] **Turmas recursais** dos juizados, incluídas nas decisões
 - [x] **ID próprio e estável** em cada registro (prefixos `jfp-`, `jfe-`, `jfa-`, `jfn-`, `jfd-`, `jft-`)
 - [x] **Fonte oficial preservada** em cada registro, com texto literal e datas em ISO 8601

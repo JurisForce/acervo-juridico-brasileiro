@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-12",
+  "gerado_em": "2026-12-13",
   "repositorio": "JurisForce/acervo-juridico-brasileiro",
   "licenca": "CC-BY-NC-4.0",
-  "total_assets": 1667,
-  "total_registros": 47004991,
-  "total_bytes": 30933135806,
+  "total_assets": 1668,
+  "total_registros": 47081287,
+  "total_bytes": 30959697037,
   "tribunais": 79,
   "assets": [
     {
@@ -693,39 +693,39 @@
     },
     {
       "asset": "justica-do-trabalho__TRT16__2023.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2023",
-      "registros": 26,
-      "bytes": 8506,
-      "sha256": "e75afe1ebe1940ceab7ab9dc2b9fd477230ff4900e217e29ad46356331633cf1",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2023.jsonl.gz"
+      "registros": 513,
+      "bytes": 212847,
+      "sha256": "7a33993607a3d086820842aa5ca433d37fe627459a9e50743919cb2f9d37e086",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2023.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2024.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2024",
-      "registros": 735,
-      "bytes": 307241,
-      "sha256": "4d32344ed9900841449ec220ed50633c7ab08499f07748d76592a16a7e408ffb",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2024.jsonl.gz"
+      "registros": 5530,
+      "bytes": 2631012,
+      "sha256": "59e78ad99c29b54ac1947f9f3be862afe46e4a8b7133aad4978a1a4fa2387583",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2024.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2025.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2025",
-      "registros": 5272,
-      "bytes": 3469436,
-      "sha256": "c23843b21dcab4940e288a12748d1c89f53ae384816d70da0bf90ef1f38f82bc",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2025.jsonl.gz"
+      "registros": 8798,
+      "bytes": 5780496,
+      "sha256": "4a596f02eb1d1aaedebfe9d06b44681197db4f69f36f6329c831432317fc01e9",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2025.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-01.jsonl.gz",
@@ -741,99 +741,99 @@
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-02.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-02",
-      "registros": 501,
-      "bytes": 426638,
-      "sha256": "b383fec975d30561c775c53f88089d5e14ab5f45a74eb91406e83eb37b9add05",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-02.jsonl.gz"
+      "registros": 594,
+      "bytes": 499800,
+      "sha256": "6d001799e225bdaa093df413f7f95cf26a13450e4021629419a3de1aa425c411",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-02.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-03.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-03",
-      "registros": 796,
-      "bytes": 888907,
-      "sha256": "0198ba4d4e5d82c38c50e5a88ea840e6db97829ee1ffeeed6e38c80e511b1734",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-03.jsonl.gz"
+      "registros": 909,
+      "bytes": 1019178,
+      "sha256": "4ce7adbe892ed56548aa3e9ffab96e2e5c1118339ef24f78ec3c2eb8197221bc",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-03.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-04.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-04",
-      "registros": 916,
-      "bytes": 1055145,
-      "sha256": "8b1ecc7c9263f8364ebb493a222050b5db265a8b95866578a0defc40b394af41",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-04.jsonl.gz"
+      "registros": 1050,
+      "bytes": 1205283,
+      "sha256": "387737dde723752e0f478eeac2c8dd7513a370f0f8376b923a9afd8377bd26f6",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-04.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-05.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-05",
-      "registros": 842,
-      "bytes": 1002898,
-      "sha256": "e66a85f736271048410d27c8956465eea07e2e3951219b5713eff84cf2fca7b6",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-05.jsonl.gz"
+      "registros": 929,
+      "bytes": 1106582,
+      "sha256": "8777634a5a16d2ed87ba4f900ff610d7da3b651ee559598a9dd9cc155632bd99",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-05.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-06.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-06",
-      "registros": 786,
-      "bytes": 937266,
-      "sha256": "392591244665ae9620d22e9b8eb4f322e83bd49c12158d4152f8c19cf19ff9c7",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-06.jsonl.gz"
+      "registros": 836,
+      "bytes": 999726,
+      "sha256": "1beab18398739e8dada3655d111fa766c652a25b218716ea349520e8bad62235",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-06.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-07.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-07",
-      "registros": 1475,
-      "bytes": 1791608,
-      "sha256": "1bbcd1d456d92c262d3634e88741908975d6ac4b92248a5e4b15008f00361471",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-07.jsonl.gz"
+      "registros": 1619,
+      "bytes": 1970877,
+      "sha256": "3e79bf65289c43f906d9b6d40dfd0262e11cdb29f365d28bae8cb6c53cce46a5",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-07.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-08.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-08",
-      "registros": 1231,
-      "bytes": 1485854,
-      "sha256": "4cf632e6ef9940a5098081de146a40758e29c36bef9eafbbf8c881c0e31f5e0c",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-08.jsonl.gz"
+      "registros": 1308,
+      "bytes": 1583167,
+      "sha256": "04396a7adf127c731ccfc3dd835cb306d13731eceacebfe0c80721573f6ba17a",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-08.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT16__2026-09.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-do-trabalho",
       "tribunal": "TRT16",
       "periodo": "2026-09",
-      "registros": 1106,
-      "bytes": 1348645,
-      "sha256": "1a5521790417fe5314c5ed1ee020e7f415b373bc60eb032e65abd83acc6e11d5",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-do-trabalho__TRT16__2026-09.jsonl.gz"
+      "registros": 1182,
+      "bytes": 1444287,
+      "sha256": "e565e05f25445dcf5d07d7819ccb69885f6d941846f4e804154e7138221574e6",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-do-trabalho__TRT16__2026-09.jsonl.gz"
     },
     {
       "asset": "justica-do-trabalho__TRT17__2020.jsonl.gz",
@@ -3801,15 +3801,15 @@
     },
     {
       "asset": "justica-estadual__TJAM__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJAM",
       "periodo": "2026-12",
-      "registros": 64,
-      "bytes": 17838,
-      "sha256": "2b401398efee4c695b6db94fab786ae38ec36a004f1c5bc5d658f3dcf2cad266",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJAM__2026-12.jsonl.gz"
+      "registros": 83,
+      "bytes": 22048,
+      "sha256": "0601ea5ef17bfef5af5a587f598103bd1e7e478ec23ba0dcb88cf7f23ac1f508",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJAM__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJAP__2026-07.jsonl.gz",
@@ -3873,15 +3873,15 @@
     },
     {
       "asset": "justica-estadual__TJAP__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJAP",
       "periodo": "2026-12",
-      "registros": 38,
-      "bytes": 36039,
-      "sha256": "9b5fd291ea0d74331828c292459bb8caf0a2e4f56c819d03685bc36d885c5ec5",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJAP__2026-12.jsonl.gz"
+      "registros": 40,
+      "bytes": 36967,
+      "sha256": "3eb7c80e0ad30bd0c7ec860ba3de542bc078d2f94a9b0403e4f53af64d4555ee",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJAP__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJBA__2008.jsonl.gz",
@@ -4233,15 +4233,15 @@
     },
     {
       "asset": "justica-estadual__TJBA__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJBA",
       "periodo": "2026-12",
-      "registros": 300,
-      "bytes": 398321,
-      "sha256": "3dfb4d42e8ae57c6b786edb8d734f3f9ade2655c9cf14abbe351063037aace27",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJBA__2026-12.jsonl.gz"
+      "registros": 354,
+      "bytes": 466198,
+      "sha256": "67342095aeebbc25ceb7b96bf5a8b3b40502369b0969dcbeb822cedc96c7179a",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJBA__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJCE__2011.jsonl.gz",
@@ -5145,15 +5145,15 @@
     },
     {
       "asset": "justica-estadual__TJDFT__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJDFT",
       "periodo": "2026-12",
-      "registros": 491,
-      "bytes": 544815,
-      "sha256": "74d4bce079de59200dabefe31e5f63ee24e55f521314e6b181e60d715794333b",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJDFT__2026-12.jsonl.gz"
+      "registros": 506,
+      "bytes": 557623,
+      "sha256": "d1a98dfd54e6a0dd2bd3cbb08cf929e1d2e246ab9d01d7dc4a8989a37a6a5d9f",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJDFT__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJES__1994.jsonl.gz",
@@ -5661,15 +5661,15 @@
     },
     {
       "asset": "justica-estadual__TJES__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJES",
       "periodo": "2026-12",
-      "registros": 30,
-      "bytes": 33597,
-      "sha256": "d00ae1dbaf71782cc97f600bcfdfab415364954dfbf16ad4ff31f404d8740afa",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJES__2026-12.jsonl.gz"
+      "registros": 35,
+      "bytes": 38639,
+      "sha256": "f12ed4af428a8ad327c9c9046d230e3833e18bf76f7c046a3479327b4a80b4e3",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJES__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJES__sem-data.jsonl.gz",
@@ -5817,15 +5817,15 @@
     },
     {
       "asset": "justica-estadual__TJGO__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJGO",
       "periodo": "2026-12",
-      "registros": 2014,
-      "bytes": 1844956,
-      "sha256": "ca33804c9638837713f8dbf7163da530173a0d15957c14f77b5dfa1d8bf86a7b",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJGO__2026-12.jsonl.gz"
+      "registros": 2389,
+      "bytes": 2144113,
+      "sha256": "eddc832f83ec0698a841c4d12cd3e6bc852d1201cf6a76d1cefab86cc2b4dfcc",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJGO__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJMA__2025.jsonl.gz",
@@ -5973,15 +5973,15 @@
     },
     {
       "asset": "justica-estadual__TJMA__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJMA",
       "periodo": "2026-12",
-      "registros": 85,
-      "bytes": 119021,
-      "sha256": "71fc8c8915f933bdc23b6b9926cb34f5a0b19cfb94910455d56b66082b752e56",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJMA__2026-12.jsonl.gz"
+      "registros": 103,
+      "bytes": 143378,
+      "sha256": "8722b82fd38906610ec39f9a7b231f01b02b6d108df7502a0d0eff9b54b08434",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJMA__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJMG__2001.jsonl.gz",
@@ -6357,15 +6357,15 @@
     },
     {
       "asset": "justica-estadual__TJMG__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJMG",
       "periodo": "2026-12",
-      "registros": 243,
-      "bytes": 216682,
-      "sha256": "4eec14d5d49599e93d839b7e68276a35abb7ea576a15651c9c09b2820cc88daf",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJMG__2026-12.jsonl.gz"
+      "registros": 275,
+      "bytes": 256800,
+      "sha256": "47b6335f7febf2eda5bc2a9068dfdcf98fd0e84b47ae73d85ec4d63632388789",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJMG__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJMS__2001.jsonl.gz",
@@ -7077,15 +7077,15 @@
     },
     {
       "asset": "justica-estadual__TJMT__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJMT",
       "periodo": "2026-12",
-      "registros": 209,
-      "bytes": 245409,
-      "sha256": "9c57bf3a5d683a11a6698049caa77737fa17b5a4fd02b366c17d8a9b734e89fa",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJMT__2026-12.jsonl.gz"
+      "registros": 259,
+      "bytes": 302917,
+      "sha256": "205dace3874b0e8eb8aeaf92ef6ab093b746e9ed0e8284219ab3567dff40a864",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJMT__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJPA__1970.jsonl.gz",
@@ -7353,15 +7353,15 @@
     },
     {
       "asset": "justica-estadual__TJPA__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJPA",
       "periodo": "2026-12",
-      "registros": 122,
-      "bytes": 158953,
-      "sha256": "46fc004969486b1492e8fc1c508ea446a013cd273c2cd5a39111010236345a10",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJPA__2026-12.jsonl.gz"
+      "registros": 146,
+      "bytes": 187284,
+      "sha256": "de3cc445ae2d893e2261a5beb3c7b8f051682c385f32c31b86235c023412306d",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJPA__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJPB__2026-01.jsonl.gz",
@@ -7497,15 +7497,15 @@
     },
     {
       "asset": "justica-estadual__TJPB__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJPB",
       "periodo": "2026-12",
-      "registros": 5,
-      "bytes": 8089,
-      "sha256": "0a1ecfab72e9bb49a1b1fe368cb5bff8bfd1dcfd397ce631076dcf657e01e9d8",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJPB__2026-12.jsonl.gz"
+      "registros": 10,
+      "bytes": 14225,
+      "sha256": "28d4a3149dff2cdebee97bde882474eb54e5fabd96328855ca61f7e78c7fc946",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJPB__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJPE__1979.jsonl.gz",
@@ -8385,15 +8385,15 @@
     },
     {
       "asset": "justica-estadual__TJPI__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJPI",
       "periodo": "2026-12",
-      "registros": 156,
-      "bytes": 173477,
-      "sha256": "9656402e349845057f1baed272e5ea603a716ac69cb5b772f19707b855644072",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJPI__2026-12.jsonl.gz"
+      "registros": 167,
+      "bytes": 186850,
+      "sha256": "3f79462fe259c961c5ab56c9a386be2490c2b32e0784c9aff85838c891c94b6a",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJPI__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJPI__sem-data.jsonl.gz",
@@ -9333,15 +9333,15 @@
     },
     {
       "asset": "justica-estadual__TJRJ__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJRJ",
       "periodo": "2026-12",
-      "registros": 3951,
-      "bytes": 3901733,
-      "sha256": "704038f02e796464f9a4d8616a67a5cd3adb3e6a5e02da75a771055ef3d758d1",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJRJ__2026-12.jsonl.gz"
+      "registros": 3991,
+      "bytes": 3943374,
+      "sha256": "b695c5bd0e2e24dfe27948c2f32f45604bf8094a766b8780227e6c3b246b7476",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJRJ__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJRO__2016.jsonl.gz",
@@ -9597,15 +9597,15 @@
     },
     {
       "asset": "justica-estadual__TJRO__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJRO",
       "periodo": "2026-12",
-      "registros": 526,
-      "bytes": 646147,
-      "sha256": "2ddcb6394392797d71e3ac0cf8fd2531cce099c744e6d664c367636f06036030",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJRO__2026-12.jsonl.gz"
+      "registros": 536,
+      "bytes": 655205,
+      "sha256": "26d06fdfc2e1630e72ede1fe729ca3251a6b5b1ff3420bc6ca54e425591be890",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJRO__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJRR__2006.jsonl.gz",
@@ -9981,15 +9981,15 @@
     },
     {
       "asset": "justica-estadual__TJRR__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJRR",
       "periodo": "2026-12",
-      "registros": 132,
-      "bytes": 242381,
-      "sha256": "66fa9d539bb26a2f5ed249797c8bc6de93a8079857938f1c1a186419a727f92f",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJRR__2026-12.jsonl.gz"
+      "registros": 135,
+      "bytes": 245586,
+      "sha256": "470d508b2c6c9b24e97127c6e89dbaa599b2ee756cd43af207501712acaeb6e9",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJRR__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJRS__2010.jsonl.gz",
@@ -10197,15 +10197,15 @@
     },
     {
       "asset": "justica-estadual__TJRS__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJRS",
       "periodo": "2026-12",
-      "registros": 2757,
-      "bytes": 2076970,
-      "sha256": "c61c1bf964f180c36d149ef13b6c335490a3ea132c4974a17c0088aaa273a427",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJRS__2026-12.jsonl.gz"
+      "registros": 3022,
+      "bytes": 2314740,
+      "sha256": "928b5c41b3fb860703a4527bc329009ce3a448adf986f02bb365def1258f84a7",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJRS__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJSC__2022.jsonl.gz",
@@ -10389,15 +10389,15 @@
     },
     {
       "asset": "justica-estadual__TJSC__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJSC",
       "periodo": "2026-12",
-      "registros": 500,
-      "bytes": 594619,
-      "sha256": "2797d2507335c6633c626ac291fc5d67c7b0aa3c9f4af564b4b62ce22d03ed1d",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJSC__2026-12.jsonl.gz"
+      "registros": 563,
+      "bytes": 665700,
+      "sha256": "cef4fcc88f79fc518cc7a15ce249f0f8ad8abfa19ef3fe2fe557e23c86e0deaa",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJSC__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJSE__2025.jsonl.gz",
@@ -10545,15 +10545,15 @@
     },
     {
       "asset": "justica-estadual__TJSE__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJSE",
       "periodo": "2026-12",
-      "registros": 21,
-      "bytes": 12456,
-      "sha256": "a6d14c251b699b9981b4b162cab3e622e35b930afcb1d59760c887bcf697c357",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJSE__2026-12.jsonl.gz"
+      "registros": 27,
+      "bytes": 14779,
+      "sha256": "5bc8492ff773f3aef8526209e76180b36c242fd1ff28ed63f361d0f384f81601",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJSE__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJSP__2014.jsonl.gz",
@@ -10833,15 +10833,15 @@
     },
     {
       "asset": "justica-estadual__TJSP__2026-12.jsonl.gz",
-      "release": "decisoes-2026-12-12",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-estadual",
       "tribunal": "TJSP",
       "periodo": "2026-12",
-      "registros": 277,
-      "bytes": 292760,
-      "sha256": "bf728fa0beb47bd505ad1ade814f3d45afaf74df01612fd3a2aa258ba67ca729",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12/justica-estadual__TJSP__2026-12.jsonl.gz"
+      "registros": 337,
+      "bytes": 363566,
+      "sha256": "ae0c7db961d5d20dd3d399d3da7cf4339355dd65f9a1bbfd7166695689f7da66",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-estadual__TJSP__2026-12.jsonl.gz"
     },
     {
       "asset": "justica-estadual__TJTO__2025.jsonl.gz",
@@ -12272,16 +12272,28 @@
       "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12.2/justica-federal__TRF3__sem-data.jsonl.gz"
     },
     {
+      "asset": "justica-federal__TRF4__2020.jsonl.gz",
+      "release": "decisoes-2026-12-13",
+      "segmento": "justica-federal",
+      "tribunal": "TRF4",
+      "periodo": "2020",
+      "registros": 41385,
+      "bytes": 12741409,
+      "sha256": "baeb3c59303d6981f8e6d0854fca2fe7b9db93266bcd513ec7b0d82137f4646f",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-federal__TRF4__2020.jsonl.gz"
+    },
+    {
       "asset": "justica-federal__TRF4__2021.jsonl.gz",
-      "release": "decisoes-2026-12-12.2",
+      "release": "decisoes-2026-12-13",
       "segmento": "justica-federal",
       "tribunal": "TRF4",
       "periodo": "2021",
-      "registros": 449591,
-      "bytes": 151003765,
-      "sha256": "0533232e2343f8bfdff4afefd4778f30786a5be634cb90801b913e7fb64fd208",
-      "publicado_em": "2026-12-12",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12.2/justica-federal__TRF4__2021.jsonl.gz"
+      "registros": 473863,
+      "bytes": 158096747,
+      "sha256": "c9c4b8095ea9a5762b136eb034986a2232401e8b2507b1c45632719c6a31f78f",
+      "publicado_em": "2026-12-13",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-13/justica-federal__TRF4__2021.jsonl.gz"
     },
     {
       "asset": "justica-federal__TRF4__2022.jsonl.gz",
