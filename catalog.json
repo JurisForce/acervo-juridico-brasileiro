@@ -5,7 +5,7 @@
   "repositorio": "https://github.com/JurisForce/acervo-juridico-brasileiro",
   "licenca": "CC-BY-NC-4.0",
   "uso_comercial": "https://jurisforce.com.br/contato",
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "schemas": {
     "precedente": "schemas/precedente.schema.json",
     "enunciado": "schemas/enunciado.schema.json",
@@ -120,10 +120,10 @@
     "decisoes_judiciais": {
       "local": "GitHub Releases (ver releases-index.json)",
       "schema": "schemas/decisao-judicial.schema.json",
-      "registros": 47081287,
-      "assets": 1668,
+      "registros": 47243358,
+      "assets": 1678,
       "tribunais": 79,
-      "gib": 28.83
+      "gib": 28.9
     },
     "taxonomias": {
       "caminho": "taxonomias/",
