@@ -5,7 +5,7 @@
   "repositorio": "https://github.com/JurisForce/acervo-juridico-brasileiro",
   "licenca": "CC-BY-NC-4.0",
   "uso_comercial": "https://jurisforce.com.br/contato",
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "schemas": {
     "precedente": "schemas/precedente.schema.json",
     "enunciado": "schemas/enunciado.schema.json",
@@ -26,10 +26,10 @@
     "precedentes": {
       "caminho": "precedentes/",
       "schema": "schemas/precedente.schema.json",
-      "registros": 17330,
+      "registros": 17334,
       "tribunais": 68,
-      "com_tese": 15738,
-      "questao_apenas": 1535,
+      "com_tese": 15740,
+      "questao_apenas": 1537,
       "metadado_apenas": 57
     },
     "enunciados": {
@@ -105,9 +105,9 @@
     "legislacao": {
       "caminho": "legislacao/",
       "schema": "schemas/norma.schema.json",
-      "registros": 1203133,
+      "registros": 1203136,
       "por_esfera": {
-        "federal": 191701,
+        "federal": 191704,
         "estadual": 698420,
         "municipal": 38623,
         "atos-de-orgaos-federais": 272669,
@@ -120,10 +120,10 @@
     "decisoes_judiciais": {
       "local": "GitHub Releases (ver releases-index.json)",
       "schema": "schemas/decisao-judicial.schema.json",
-      "registros": 47243358,
+      "registros": 47325926,
       "assets": 1678,
       "tribunais": 79,
-      "gib": 28.9
+      "gib": 28.92
     },
     "taxonomias": {
       "caminho": "taxonomias/",
