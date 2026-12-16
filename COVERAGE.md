@@ -1,4 +1,4 @@
-# Cobertura Real e Limitações Conhecidas (2026-12-15)
+# Cobertura Real e Limitações Conhecidas (2026-12-16)
 
 Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasileiro** contém hoje, quais parcelas possuem texto integral/tese versus apenas metadados, e quais lacunas conhecidas ainda estão em expansão. Para leitura programática, use [catalog.json](catalog.json), [releases-index.json](releases-index.json) e [coverage_matrix.csv](coverage_matrix.csv).
 
@@ -6,8 +6,8 @@ Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasil
 
 | Pilar | Registros | Observação honesta de cobertura |
 |---|---:|---|
-| Decisões judiciais (Releases) | 47.325.926 | 79 tribunais/órgãos em 1.678 assets (28.92 GiB); ver tabela por tribunal em `coverage_matrix.csv` |
-| Legislação federal | 191.704 | Principais códigos e leis estruturantes (incl. CF/88, CC, CPC, CP, CPP, CLT, CTN, CDC, ECA, LGPD, Lei 14.133/2021 e LC 214/2025) compilados; maioria histórica em `versao_texto: original` |
+| Decisões judiciais (Releases) | 47.327.378 | 79 tribunais/órgãos em 1.678 assets (28.93 GiB); ver tabela por tribunal em `coverage_matrix.csv` |
+| Legislação federal | 191.711 | Principais códigos e leis estruturantes (incl. CF/88, CC, CPC, CP, CPP, CLT, CTN, CDC, ECA, LGPD, Lei 14.133/2021 e LC 214/2025) compilados; maioria histórica em `versao_texto: original` |
 | Legislação estadual | 698.420 | 27 UFs presentes, porém **PR (8)** e **RJ (1.335)** têm cobertura parcial na fonte |
 | Legislação municipal | 38.623 | 911 de 5.570 municípios brasileiros; cobertura concentrada em municípios com SAPL público |
 | Atos de órgãos federais | 272.669 | 90 órgãos/agências; RFB normalizada em 28 tipos de ato |
@@ -34,8 +34,8 @@ Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasil
 | TJPR | `justica-estadual` | 5.837.424 | 1991–2026 | 0 |
 | STJ | `tribunais-superiores` | 5.164.961 | 1989–2026 | 2 |
 | TRF4 | `justica-federal` | 2.826.110 | 2020–2026 | 0 |
-| TJDFT | `justica-estadual` | 2.533.897 | 1989–2026 | 0 |
-| TJBA | `justica-estadual` | 1.970.654 | 2008–2026 | 0 |
+| TJDFT | `justica-estadual` | 2.533.926 | 1989–2026 | 0 |
+| TJBA | `justica-estadual` | 1.970.689 | 2008–2026 | 0 |
 | TJMS | `justica-estadual` | 1.659.008 | 2001–2026 | 0 |
 | TRF3 | `justica-federal` | 1.632.231 | 1953–2026 | 312 |
 | TRF1 | `justica-federal` | 1.473.336 | 1981–2026 | 2.558 |
@@ -43,10 +43,10 @@ Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasil
 | TJPE | `justica-estadual` | 1.169.776 | 1979–2026 | 0 |
 | STF | `tribunais-superiores` | 991.898 | 1971–2026 | 736 |
 | TRF5 | `justica-federal` | 962.078 | 2005–2026 | 0 |
-| TJES | `justica-estadual` | 789.921 | 1994–2026 | 261.199 |
-| TJRS | `justica-estadual` | 789.328 | 2010–2026 | 0 |
+| TJES | `justica-estadual` | 789.930 | 1994–2026 | 261.199 |
+| TJRS | `justica-estadual` | 789.778 | 2010–2026 | 0 |
 | TJAL | `justica-estadual` | 740.926 | 2005–2026 | 0 |
-| TJRO | `justica-estadual` | 676.165 | 2016–2026 | 0 |
-| TJCE | `justica-estadual` | 638.496 | 2011–2026 | 0 |
-| TJMG | `justica-estadual` | 631.099 | 2001–2026 | 0 |
-| TJMT | `justica-estadual` | 629.257 | 2015–2026 | 0 |
+| TJRO | `justica-estadual` | 676.178 | 2016–2026 | 0 |
+| TJCE | `justica-estadual` | 638.504 | 2011–2026 | 0 |
+| TJMG | `justica-estadual` | 631.199 | 2001–2026 | 0 |
+| TJMT | `justica-estadual` | 629.310 | 2015–2026 | 0 |
