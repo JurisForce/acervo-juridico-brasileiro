@@ -1,6 +1,6 @@
 pilar,segmento,entidade,registros_total,com_tese_ou_url,sem_data_ou_metadado,ano_min,ano_max,observacao
 precedentes,tribunais-superiores,STF,7543,7311,49,,,questao_apenas=183
-precedentes,tribunais-superiores,STJ,3060,2695,0,,,questao_apenas=365
+precedentes,tribunais-superiores,STJ,3060,2696,0,,,questao_apenas=364
 precedentes,tribunais-superiores,TST,1616,1516,0,,,questao_apenas=100
 precedentes,tribunais-superiores,TNU,490,471,0,,,questao_apenas=19
 precedentes,tribunais-de-contas,TCU,292,292,0,,,questao_apenas=0
@@ -32,7 +32,7 @@ precedentes,justica-do-trabalho,TRT8,66,47,0,,,questao_apenas=19
 precedentes,orgaos-administrativos,AGU,64,64,0,,,questao_apenas=0
 precedentes,tribunais-de-contas,TCDF,64,64,0,,,questao_apenas=0
 precedentes,justica-do-trabalho,TRT24,56,51,0,,,questao_apenas=5
-precedentes,justica-do-trabalho,TRT5,51,43,0,,,questao_apenas=8
+precedentes,justica-do-trabalho,TRT5,52,43,0,,,questao_apenas=9
 precedentes,justica-do-trabalho,TRT7,50,26,0,,,questao_apenas=24
 precedentes,justica-estadual,TJRS,47,46,0,,,questao_apenas=1
 precedentes,justica-do-trabalho,TRT12,46,43,0,,,questao_apenas=3
@@ -54,7 +54,7 @@ precedentes,justica-federal,TRF5,26,26,0,,,questao_apenas=0
 precedentes,justica-do-trabalho,TRT10,25,15,0,,,questao_apenas=10
 precedentes,justica-estadual,TJPI,25,19,0,,,questao_apenas=6
 precedentes,justica-federal,TRF2,25,22,0,,,questao_apenas=3
-precedentes,justica-federal,TRF6,24,5,0,,,questao_apenas=19
+precedentes,justica-federal,TRF6,25,5,0,,,questao_apenas=20
 precedentes,justica-estadual,TJMA,23,23,0,,,questao_apenas=0
 precedentes,justica-estadual,TJSE,23,7,0,,,questao_apenas=16
 precedentes,justica-do-trabalho,TRT23,22,18,0,,,questao_apenas=4
@@ -110,9 +110,9 @@ legislacao_estadual,estadual,PR,8,,,,,cobertura parcial na fonte
 decisoes_releases,tribunais-superiores,TST,9189655,,20,1994,2026,
 decisoes_releases,justica-estadual,TJPR,5837424,,0,1991,2026,
 decisoes_releases,tribunais-superiores,STJ,5164961,,2,1989,2026,
-decisoes_releases,justica-federal,TRF4,2826110,,0,2020,2026,
-decisoes_releases,justica-estadual,TJDFT,2533926,,0,1989,2026,
-decisoes_releases,justica-estadual,TJBA,1970689,,0,2008,2026,
+decisoes_releases,justica-federal,TRF4,2974789,,0,2020,2026,
+decisoes_releases,justica-estadual,TJDFT,2533956,,0,1989,2026,
+decisoes_releases,justica-estadual,TJBA,1970736,,0,2008,2026,
 decisoes_releases,justica-estadual,TJMS,1659008,,0,2001,2026,
 decisoes_releases,justica-federal,TRF3,1632231,,312,1953,2026,
 decisoes_releases,justica-federal,TRF1,1473336,,2558,1981,2026,
@@ -120,33 +120,33 @@ decisoes_releases,justica-federal,TRF2,1236693,,0,2018,2026,
 decisoes_releases,justica-estadual,TJPE,1169776,,0,1979,2026,
 decisoes_releases,tribunais-superiores,STF,991898,,736,1971,2026,
 decisoes_releases,justica-federal,TRF5,962078,,0,2005,2026,
-decisoes_releases,justica-estadual,TJES,789930,,261199,1994,2026,
-decisoes_releases,justica-estadual,TJRS,789778,,0,2010,2026,
+decisoes_releases,justica-estadual,TJRS,790319,,0,2010,2026,
+decisoes_releases,justica-estadual,TJES,789938,,261199,1994,2026,
 decisoes_releases,justica-estadual,TJAL,740926,,0,2005,2026,
-decisoes_releases,justica-estadual,TJRO,676178,,0,2016,2026,
+decisoes_releases,justica-estadual,TJRO,676426,,0,2016,2026,
 decisoes_releases,justica-estadual,TJCE,638504,,0,2011,2026,
-decisoes_releases,justica-estadual,TJMG,631199,,0,2001,2026,
-decisoes_releases,justica-estadual,TJMT,629310,,0,2015,2026,
-decisoes_releases,justica-estadual,TJSP,620606,,0,2014,2026,
+decisoes_releases,justica-estadual,TJMG,631211,,0,2001,2026,
+decisoes_releases,justica-estadual,TJMT,629362,,0,2015,2026,
+decisoes_releases,justica-estadual,TJSP,620687,,0,2014,2026,
 decisoes_releases,tribunais-de-contas,TCU,612826,,745,1991,2026,
-decisoes_releases,justica-estadual,TJRJ,546999,,0,2007,2026,
+decisoes_releases,justica-estadual,TJRJ,547051,,0,2007,2026,
 decisoes_releases,justica-federal,TRF6,415896,,0,2023,2026,
-decisoes_releases,justica-estadual,TJPI,411200,,41,2018,2026,
+decisoes_releases,justica-estadual,TJPI,411205,,41,2018,2026,
 decisoes_releases,justica-do-trabalho,TRT1,372772,,0,2001,2026,
-decisoes_releases,justica-estadual,TJPA,265109,,0,1970,2026,
-decisoes_releases,justica-estadual,TJSC,246606,,0,2022,2026,
-decisoes_releases,justica-estadual,TJAM,200686,,0,2006,2026,
+decisoes_releases,justica-estadual,TJPA,265122,,0,1970,2026,
+decisoes_releases,justica-estadual,TJSC,246650,,0,2022,2026,
+decisoes_releases,justica-estadual,TJAM,200687,,0,2006,2026,
 decisoes_releases,justica-do-trabalho,TRT12,180498,,0,2020,2026,
 decisoes_releases,orgaos-administrativos,CARF,163141,,0,2009,2026,
 decisoes_releases,justica-do-trabalho,TRT9,160135,,0,2021,2026,
 decisoes_releases,justica-do-trabalho,TRT10,133677,,0,2021,2026,
 decisoes_releases,justica-do-trabalho,TRT18,127865,,0,2021,2026,
-decisoes_releases,justica-estadual,TJMA,127283,,0,2025,2026,
+decisoes_releases,justica-estadual,TJMA,127314,,0,2025,2026,
 decisoes_releases,tribunais-de-contas,TCE-PB,126199,,0,2007,2026,
 decisoes_releases,justica-estadual,TJAC,116272,,0,2005,2026,
 decisoes_releases,justica-do-trabalho,TRT3,114359,,0,2020,2026,
-decisoes_releases,justica-estadual,TJSE,111513,,0,2025,2026,
-decisoes_releases,justica-estadual,TJRR,80524,,0,2006,2026,
+decisoes_releases,justica-estadual,TJSE,111516,,0,2025,2026,
+decisoes_releases,justica-estadual,TJRR,80525,,0,2006,2026,
 decisoes_releases,orgaos-administrativos,TIT-SP,70652,,0,2009,2026,
 decisoes_releases,tribunais-de-contas,TCE-RS,59016,,0,2011,2026,
 decisoes_releases,tribunais-de-contas,TCE-PE,57825,,0,2015,2026,
@@ -154,7 +154,7 @@ decisoes_releases,justica-do-trabalho,TRT11,53772,,0,2020,2026,
 decisoes_releases,justica-do-trabalho,TRT21,53347,,0,2020,2026,
 decisoes_releases,tribunais-de-contas,TCM-GO,52569,,0,2020,2026,
 decisoes_releases,justica-do-trabalho,TRT19,51445,,0,2020,2026,
-decisoes_releases,justica-estadual,TJGO,40005,,0,2026,2026,
+decisoes_releases,justica-estadual,TJGO,40277,,0,2026,2026,
 decisoes_releases,justica-do-trabalho,TRT6,34879,,0,2022,2026,
 decisoes_releases,justica-do-trabalho,TRT16,31997,,0,2018,2026,
 decisoes_releases,tribunais-superiores,TNU,30047,,0,2017,2026,
@@ -163,12 +163,12 @@ decisoes_releases,tribunais-superiores,STM,27239,,0,1982,2026,
 decisoes_releases,justica-do-trabalho,TRT13,15746,,0,2020,2026,
 decisoes_releases,tribunais-de-contas,TCM-SP,15467,,32,1987,2026,
 decisoes_releases,justica-eleitoral,TRE-PR,8167,,0,2020,2026,
-decisoes_releases,justica-estadual,TJPB,7674,,0,2026,2026,
+decisoes_releases,justica-estadual,TJPB,7676,,0,2026,2026,
 decisoes_releases,justica-militar-estadual,TJMMG,3846,,0,2020,2026,
 decisoes_releases,tribunais-de-contas,TCE-MS,3597,,0,1995,2026,
 decisoes_releases,orgaos-administrativos,CVM,1374,,0,1999,2025,
 decisoes_releases,orgaos-administrativos,CADE,598,,0,2002,2024,cobertura inicial/parcial
-decisoes_releases,justica-estadual,TJAP,464,,0,2026,2026,cobertura inicial/parcial
+decisoes_releases,justica-estadual,TJAP,471,,0,2026,2026,cobertura inicial/parcial
 decisoes_releases,justica-do-trabalho,TRT5,146,,0,2015,2025,cobertura inicial/parcial
 decisoes_releases,justica-do-trabalho,TRT2,130,,0,2020,2022,cobertura inicial/parcial
 decisoes_releases,justica-do-trabalho,TRT4,130,,0,2018,2022,cobertura inicial/parcial
