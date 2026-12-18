@@ -1,4 +1,4 @@
-# Cobertura Real e Limitações Conhecidas (2026-12-17)
+# Cobertura Real e Limitações Conhecidas (2026-12-18)
 
 Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasileiro** contém hoje, quais parcelas possuem texto integral/tese versus apenas metadados, e quais lacunas conhecidas ainda estão em expansão. Para leitura programática, use [catalog.json](catalog.json), [releases-index.json](releases-index.json) e [coverage_matrix.csv](coverage_matrix.csv).
 
@@ -13,7 +13,7 @@ Este documento apresenta de forma transparente o que o **Acervo Jurídico Brasil
 | Atos de órgãos federais | 272.669 | 90 órgãos/agências; RFB normalizada em 28 tipos de ato |
 | Tratados internacionais | 1.720 | OIT, bitributação, direitos humanos e decretos promulgatórios federais (Mercosul, cooperação jurídica, comércio, clima e demais convenções) |
 | Enunciados | 29.475 | CJF, ENFAM, TCU, **FONAJE** (Cíveis, Criminais e Fazenda Pública) e **PGFN** (Lei 14.133/21 e 8.666/93), saneados com arrays JSON reais e URL oficial |
-| Precedentes qualificados | 17.336 | **15.741** com tese/enunciado, **1.538** apenas com questão jurídica e **57** apenas metadados (inclui STF Controle Concentrado enriquecido + Súmulas **CARF**, **AGU**, **TCDF**, **PGDF** e **CFOAB**) |
+| Precedentes qualificados | 17.343 | **15.750** com tese/enunciado, **1.536** apenas com questão jurídica e **57** apenas metadados (inclui STF Controle Concentrado enriquecido + Súmulas **CARF**, **AGU**, **TCDF**, **PGDF** e **CFOAB**) |
 | Decisões administrativas | 595 | CVM (PAS); grandes volumes administrativos (CARF, TIT-SP, CVM, CADE) ficam nos Releases sob `orgaos-administrativos` |
 | Taxonomias oficiais (TPU CNJ) | 8.844 | Classes, Assuntos, Movimentos e Documentos oficiais do CNJ com hierarquia reconstruída (`taxonomias/CNJ/`) |
 

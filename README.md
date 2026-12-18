@@ -53,20 +53,20 @@ organizados para isso.
 
 <!-- acervo:inicio -->
 
-**Retrato do acervo em 17/12/2026** (gerado automaticamente a cada atualização)
+**Retrato do acervo em 18/12/2026** (gerado automaticamente a cada atualização)
 
 | Conteúdo | Registros |
 |---|---:|
 | Decisões judiciais (Releases) | 47.477.507 |
 | Normas (federais, estaduais, municipais, atos de órgãos e tratados) | 1.203.148 |
 | Enunciados | 29.475 |
-| Precedentes qualificados | 17.336 |
+| Precedentes qualificados | 17.343 |
 | Decisões administrativas | 595 |
 | Taxonomias oficiais (TPU CNJ) | 8.844 |
 
 ### O que tem aqui
 
-- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 68 tribunais (17.336)
+- [x] **Precedentes qualificados**: súmulas, súmulas vinculantes, temas repetitivos e de repercussão geral, IRDR, IAC e afins, de 68 tribunais (17.343)
 - [x] **Enunciados**: CJF, ENFAM, FONAJE, PGFN, TCU (29.475)
 - [x] **Decisões administrativas**: CVM (595)
 - [x] **Legislação federal** (191.716 normas)

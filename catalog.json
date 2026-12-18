@@ -5,7 +5,7 @@
   "repositorio": "https://github.com/JurisForce/acervo-juridico-brasileiro",
   "licenca": "CC-BY-NC-4.0",
   "uso_comercial": "https://jurisforce.com.br/contato",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "schemas": {
     "precedente": "schemas/precedente.schema.json",
     "enunciado": "schemas/enunciado.schema.json",
@@ -26,10 +26,10 @@
     "precedentes": {
       "caminho": "precedentes/",
       "schema": "schemas/precedente.schema.json",
-      "registros": 17336,
+      "registros": 17343,
       "tribunais": 68,
-      "com_tese": 15741,
-      "questao_apenas": 1538,
+      "com_tese": 15750,
+      "questao_apenas": 1536,
       "metadado_apenas": 57
     },
     "enunciados": {
