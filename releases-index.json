@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-19",
+  "gerado_em": "2027-01-01",
   "repositorio": "JurisForce/acervo-juridico-brasileiro",
   "licenca": "CC-BY-NC-4.0",
-  "total_assets": 1679,
-  "total_registros": 47813391,
-  "total_bytes": 31220982570,
+  "total_assets": 1681,
+  "total_registros": 48836428,
+  "total_bytes": 31535636926,
   "tribunais": 79,
   "assets": [
     {
@@ -12392,16 +12392,40 @@
       "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-12.2/justica-federal__TRF3__sem-data.jsonl.gz"
     },
     {
+      "asset": "justica-federal__TRF4__2017.jsonl.gz",
+      "release": "decisoes-2027-01-01",
+      "segmento": "justica-federal",
+      "tribunal": "TRF4",
+      "periodo": "2017",
+      "registros": 348222,
+      "bytes": 111081550,
+      "sha256": "bb31cdc350fa28e997d69b71bade5752cefb96e4215abc1ec026d0263b8981c3",
+      "publicado_em": "2027-01-01",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2027-01-01/justica-federal__TRF4__2017.jsonl.gz"
+    },
+    {
+      "asset": "justica-federal__TRF4__2018.jsonl.gz",
+      "release": "decisoes-2027-01-01",
+      "segmento": "justica-federal",
+      "tribunal": "TRF4",
+      "periodo": "2018",
+      "registros": 439111,
+      "bytes": 139715999,
+      "sha256": "ab194f6f1fa2e412840c61e4e7a12dd5f309a95ee4b28fa590ad38561cdda878",
+      "publicado_em": "2027-01-01",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2027-01-01/justica-federal__TRF4__2018.jsonl.gz"
+    },
+    {
       "asset": "justica-federal__TRF4__2019.jsonl.gz",
-      "release": "decisoes-2026-12-19",
+      "release": "decisoes-2027-01-01",
       "segmento": "justica-federal",
       "tribunal": "TRF4",
       "periodo": "2019",
-      "registros": 274693,
-      "bytes": 85674432,
-      "sha256": "2cbd105a99d3a58e4b46c0161b7540f543c563545b3e015f19038c0775e50994",
-      "publicado_em": "2026-12-19",
-      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2026-12-19/justica-federal__TRF4__2019.jsonl.gz"
+      "registros": 510397,
+      "bytes": 149531239,
+      "sha256": "71c68412855257a902f9315406458474ce8f9d9b5d3116127296ea18080a5f23",
+      "publicado_em": "2027-01-01",
+      "download_url": "https://github.com/JurisForce/acervo-juridico-brasileiro/releases/download/decisoes-2027-01-01/justica-federal__TRF4__2019.jsonl.gz"
     },
     {
       "asset": "justica-federal__TRF4__2020.jsonl.gz",

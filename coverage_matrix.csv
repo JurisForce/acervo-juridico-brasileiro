@@ -1,6 +1,6 @@
 pilar,segmento,entidade,registros_total,com_tese_ou_url,sem_data_ou_metadado,ano_min,ano_max,observacao
 precedentes,tribunais-superiores,STF,7543,7311,49,,,questao_apenas=183
-precedentes,tribunais-superiores,STJ,3060,2699,0,,,questao_apenas=361
+precedentes,tribunais-superiores,STJ,3069,2702,0,,,questao_apenas=367
 precedentes,tribunais-superiores,TST,1621,1522,0,,,questao_apenas=99
 precedentes,tribunais-superiores,TNU,490,471,0,,,questao_apenas=19
 precedentes,tribunais-de-contas,TCU,292,292,0,,,questao_apenas=0
@@ -23,9 +23,9 @@ precedentes,justica-do-trabalho,TRT1,85,50,0,,,questao_apenas=35
 precedentes,justica-do-trabalho,TRT15,78,50,0,,,questao_apenas=28
 precedentes,justica-do-trabalho,TRT18,75,43,0,,,questao_apenas=32
 precedentes,justica-estadual,TJAM,73,41,8,,,questao_apenas=24
+precedentes,justica-do-trabalho,TRT2,72,37,0,,,questao_apenas=35
 precedentes,justica-do-trabalho,TRT3,72,41,0,,,questao_apenas=31
-precedentes,justica-do-trabalho,TRT2,71,37,0,,,questao_apenas=34
-precedentes,justica-estadual,TJPA,70,61,0,,,questao_apenas=9
+precedentes,justica-estadual,TJPA,71,61,0,,,questao_apenas=10
 precedentes,justica-do-trabalho,TRT13,68,66,0,,,questao_apenas=2
 precedentes,justica-do-trabalho,TRT9,68,62,0,,,questao_apenas=6
 precedentes,justica-do-trabalho,TRT8,66,47,0,,,questao_apenas=19
@@ -41,9 +41,9 @@ precedentes,justica-do-trabalho,TRT19,43,37,0,,,questao_apenas=6
 precedentes,justica-do-trabalho,TRT17,42,34,0,,,questao_apenas=8
 precedentes,justica-estadual,TJDFT,41,38,0,,,questao_apenas=3
 precedentes,justica-do-trabalho,TRT22,39,33,0,,,questao_apenas=6
+precedentes,justica-do-trabalho,TRT6,37,32,0,,,questao_apenas=5
 precedentes,justica-estadual,TJTO,37,35,0,,,questao_apenas=2
 precedentes,justica-do-trabalho,TRT14,36,28,0,,,questao_apenas=8
-precedentes,justica-do-trabalho,TRT6,36,30,0,,,questao_apenas=6
 precedentes,justica-do-trabalho,TRT20,34,33,0,,,questao_apenas=1
 precedentes,justica-do-trabalho,TRT11,33,30,0,,,questao_apenas=3
 precedentes,justica-estadual,TJMS,33,25,0,,,questao_apenas=8
@@ -110,7 +110,7 @@ legislacao_estadual,estadual,PR,8,,,,,cobertura parcial na fonte
 decisoes_releases,tribunais-superiores,TST,9189655,,20,1994,2026,
 decisoes_releases,justica-estadual,TJPR,5837424,,0,1991,2026,
 decisoes_releases,tribunais-superiores,STJ,5164961,,2,1989,2026,
-decisoes_releases,justica-federal,TRF4,3307868,,0,2019,2026,
+decisoes_releases,justica-federal,TRF4,4330905,,0,2017,2026,
 decisoes_releases,justica-estadual,TJDFT,2534025,,0,1989,2026,
 decisoes_releases,justica-estadual,TJBA,1970829,,0,2008,2026,
 decisoes_releases,justica-estadual,TJMS,1659008,,0,2001,2026,
